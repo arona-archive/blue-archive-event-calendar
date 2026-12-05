@@ -26,7 +26,7 @@
 	"dependencies": {
 		"@sapphire-sh/utils": "^3.59.0",
 		"gaxios": "^8.3.3",
-		"googleapis": "^190.0.0",
+		"googleapis": "^191.0.0",
 		"jsdom": "^31.0.1"
 	},
 	"devDependencies": {
@@ -39,7 +39,7 @@
 		"eslint": "^10.16.0",
 		"eslint-config-prettier": "^10.1.9",
 		"eslint-plugin-promise": "^7.3.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"prettier-plugin-organize-imports": "^4.1.0",
 		"typescript": "npm:@typescript/typescript6@^6.0.2",
 		"typescript-eslint": "^8.74.0",
