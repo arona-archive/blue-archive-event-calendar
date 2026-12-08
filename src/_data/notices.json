@@ -1327,6 +1327,14 @@
       "startsAt": "2026-11-25T11:00",
       "endsAt": "2026-11-25T19:00",
       "url": "https://bluearchive.jp/news/newsJump/717"
+    },
+    {
+      "id": "10126120901",
+      "type": 1,
+      "title": "メンテナンス",
+      "startsAt": "2026-12-09T11:00",
+      "endsAt": "2026-12-09T17:00",
+      "url": "https://bluearchive.jp/news/newsJump/720"
     }
   ],
   "pickUps": [
@@ -3001,6 +3009,14 @@
       "startsAt": "2026-11-25T19:00",
       "endsAt": "2026-12-09T10:59",
       "url": "https://bluearchive.jp/news/newsJump/716"
+    },
+    {
+      "id": "10226120901",
+      "type": 2,
+      "title": "ピックアップ募集：★3「シミコ(マジカル)」、★3「レイサ(マジカル)」、★3「スズミ(マジカル)」、★3「ウイ」、★3「ツクヨ」",
+      "startsAt": "2026-12-09T17:00",
+      "endsAt": "2026-12-23T10:59",
+      "url": "https://bluearchive.jp/news/newsJump/719"
     }
   ],
   "events": [
@@ -3915,6 +3931,14 @@
       "startsAt": "2026-11-25T19:00",
       "endsAt": "2026-12-09T10:59",
       "url": "https://bluearchive.jp/news/newsJump/718"
+    },
+    {
+      "id": "10326120901",
+      "type": 3,
+      "title": "【復刻イベント】「魔法少女ヘヴィキャリバー～エラの野望と正義の資格～」",
+      "startsAt": "2026-12-09T17:00",
+      "endsAt": "2026-12-23T10:59",
+      "url": "https://bluearchive.jp/news/newsJump/721"
     }
   ],
   "totalAssults": [
@@ -5127,6 +5151,14 @@
       "startsAt": "2026-11-11T17:00",
       "endsAt": "2026-11-18T03:59",
       "url": "https://bluearchive.jp/news/newsJump/709"
+    },
+    {
+      "id": "10526120901",
+      "type": 5,
+      "title": "キヴォトス合同火力演習「突破演習」",
+      "startsAt": "2026-12-09T17:00",
+      "endsAt": "2026-12-16T03:59",
+      "url": "https://bluearchive.jp/news/newsJump/720"
     }
   ],
   "campaigns": [
@@ -6247,6 +6279,14 @@
       "startsAt": "2026-11-18T11:00",
       "endsAt": "2026-11-25T03:59",
       "url": "https://bluearchive.jp/news/newsJump/709"
+    },
+    {
+      "id": "10926121601",
+      "type": 9,
+      "title": "大決戦 「市街地戦・KAITEN FX Mk.0」",
+      "startsAt": "2026-12-16T11:00",
+      "endsAt": "2026-12-23T03:59",
+      "url": "https://bluearchive.jp/news/newsJump/720"
     }
   ],
   "multiFloorRaid": [
