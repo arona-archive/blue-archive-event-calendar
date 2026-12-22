@@ -1335,6 +1335,14 @@
       "startsAt": "2026-12-09T11:00",
       "endsAt": "2026-12-09T17:00",
       "url": "https://bluearchive.jp/news/newsJump/720"
+    },
+    {
+      "id": "10126122301",
+      "type": 1,
+      "title": "メンテナンス",
+      "startsAt": "2026-12-23T11:00",
+      "endsAt": "2026-12-23T21:00",
+      "url": "https://bluearchive.jp/news/newsJump/724"
     }
   ],
   "pickUps": [
@@ -3017,6 +3025,22 @@
       "startsAt": "2026-12-09T17:00",
       "endsAt": "2026-12-23T10:59",
       "url": "https://bluearchive.jp/news/newsJump/719"
+    },
+    {
+      "id": "10226122301",
+      "type": 2,
+      "title": "ピックアップ募集：★3「イクミ」、★3「マミ」",
+      "startsAt": "2026-12-23T21:00",
+      "endsAt": "2027-01-06T10:59",
+      "url": "https://bluearchive.jp/news/newsJump/723"
+    },
+    {
+      "id": "10226123001",
+      "type": 2,
+      "title": "リコレクト募集：★3「ワカモ」、★3「ホシノ(水着)」、★3「ミカ」、★3「ハナコ(水着)」、★3「ヒナ(ドレス)」、★3「ホシノ(臨戦)」、★3「シロコ＊テラー」",
+      "startsAt": "2026-12-30T11:00",
+      "endsAt": "2027-01-06T10:59",
+      "url": "https://bluearchive.jp/news/newsJump/724"
     }
   ],
   "events": [
@@ -3939,6 +3963,14 @@
       "startsAt": "2026-12-09T17:00",
       "endsAt": "2026-12-23T10:59",
       "url": "https://bluearchive.jp/news/newsJump/721"
+    },
+    {
+      "id": "10326122301",
+      "type": 3,
+      "title": "【イベント】「ENGAGE! ～トリニティフォレストに隠された秘密～」",
+      "startsAt": "2026-12-23T21:00",
+      "endsAt": "2027-01-06T10:59",
+      "url": "https://bluearchive.jp/news/newsJump/725"
     }
   ],
   "totalAssults": [
@@ -4701,6 +4733,14 @@
       "startsAt": "2026-12-02T11:00",
       "endsAt": "2026-12-09T03:59",
       "url": "https://bluearchive.jp/news/newsJump/717"
+    },
+    {
+      "id": "10426123001",
+      "type": 4,
+      "title": "総力戦 「屋内戦・ヒエロニムス」",
+      "startsAt": "2026-12-30T11:00",
+      "endsAt": "2027-01-06T03:59",
+      "url": "https://bluearchive.jp/news/newsJump/724"
     }
   ],
   "jointExcercises": [
@@ -5159,6 +5199,14 @@
       "startsAt": "2026-12-09T17:00",
       "endsAt": "2026-12-16T03:59",
       "url": "https://bluearchive.jp/news/newsJump/720"
+    },
+    {
+      "id": "10527010601",
+      "type": 5,
+      "title": "キヴォトス合同火力演習「護衛演習」",
+      "startsAt": "2027-01-06T11:00",
+      "endsAt": "2027-01-13T03:59",
+      "url": "https://bluearchive.jp/news/newsJump/724"
     }
   ],
   "campaigns": [
@@ -6295,6 +6343,14 @@
       "startsAt": "2026-12-16T11:00",
       "endsAt": "2026-12-23T03:59",
       "url": "https://bluearchive.jp/news/newsJump/720"
+    },
+    {
+      "id": "10927011301",
+      "type": 9,
+      "title": "大決戦 「市街地戦・ビナー」",
+      "startsAt": "2027-01-13T11:00",
+      "endsAt": "2027-01-20T03:59",
+      "url": "https://bluearchive.jp/news/newsJump/724"
     }
   ],
   "multiFloorRaid": [
@@ -6561,6 +6617,14 @@
       "startsAt": "2026-11-26T11:00",
       "endsAt": "2026-12-23T03:59",
       "url": "https://bluearchive.jp/news/newsJump/717"
+    },
+    {
+      "id": "101026122401",
+      "type": 10,
+      "title": "制約解除決戦「ティファレト」",
+      "startsAt": "2026-12-24T11:00",
+      "endsAt": "2027-01-20T03:59",
+      "url": "https://bluearchive.jp/news/newsJump/724"
     }
   ],
   "virtualAptitudeTest": [
