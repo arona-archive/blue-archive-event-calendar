@@ -29,7 +29,7 @@ const getCampaignTitle = (type: NoticeCampaignType, multiplier: number): string 
 const getRecollectPickUps = (elements: Element[]): string[] => {
 	const index = elements.findIndex((el) => {
 		const text = el.textContent.trim();
-		return text.startsWith('▼選択募集対象');
+		return text.startsWith('▼選択募集対象') || text.startsWith('▶選択募集対象');
 	});
 
 	const pickUpEls: Element[] = [];
@@ -286,6 +286,10 @@ const createNotice = (id: number, title: string, elements: Element[]): NoticePar
 							endsAt,
 						},
 					];
+				}
+
+				if (elements.some((el) => el.textContent.trim().startsWith('▼実装日時'))) {
+					return [];
 				}
 
 				const getType = (): NoticeType | null => {
