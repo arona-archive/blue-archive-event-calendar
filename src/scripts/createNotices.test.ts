@@ -41,8 +41,17 @@ describe('createNotices', () => {
 		expect(createPickUpNotice).not.toHaveBeenCalled();
 	});
 
-	it('skips a news whose title is filtered out', () => {
-		expect(createNotices(createNews('キャリア決済のお知らせ'))).toStrictEqual([]);
+	it.each([
+		'キャリア決済のお知らせ',
+		'『ブルーアーカイブ』4th Anniversary 特別アンケート開催',
+		'年末年始のサポート対応について',
+		'夏季休業期間中のカスタマーサポート対応について',
+		'年末年始のカスタマーサポート対応ならびにストア決済ついて',
+		'年末年始のカスタマーサポート対応ならびに決済ついて',
+		'ゴールデンウィークのカスタマーサポート対応について',
+		'ゴールデンウィーク期間中のカスタマーサポート対応ならびに決済ついて',
+	])('skips a news whose title is filtered out: %s', (title) => {
+		expect(createNotices(createNews(title))).toStrictEqual([]);
 	});
 
 	it('throws when the title is empty', () => {

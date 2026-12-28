@@ -15,7 +15,7 @@ export const PICK_UP_REGEX = /★(\d)「(.+)」/;
 
 export const TIME_THRESHOLD = 7 * 24 * 60 * 60 * 1000; // 7 days
 
-export const NOTICE_TITLE_FILTER: { value: string; position: 'start' | 'end' }[] = [
+export const NOTICE_TITLE_FILTER: { value: string; position: 'start' | 'end' | 'include' }[] = [
 	// {
 	// 	value: 'イベント',
 	// 	position: 'start',
@@ -37,8 +37,8 @@ export const NOTICE_TITLE_FILTER: { value: string; position: 'start' | 'end' }[]
 	// 	position: 'end',
 	// },
 	{
-		value: '年末年始のサポート対応',
-		position: 'start',
+		value: 'サポート対応',
+		position: 'include',
 	},
 	{
 		value: '【ミニゲーム】',

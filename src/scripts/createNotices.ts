@@ -8,13 +8,28 @@ import { createLiveStreamNotice } from './createLiveStreamNotice.js';
 import { createMaintenanceNotices } from './createMaintenanceNotice.js';
 import { createPickUpNotice } from './createPickUpNotice.js';
 
+const isTitleFiltered = (title: string): boolean =>
+	NOTICE_TITLE_FILTER.some(({ value, position }) => {
+		switch (position) {
+			case 'start': {
+				return title.startsWith(value);
+			}
+			case 'end': {
+				return title.endsWith(value);
+			}
+			case 'include': {
+				return title.includes(value);
+			}
+		}
+	});
+
 export const createNotices = (news: News): Notice[] => {
 	const title = sanitizeText(news.summary);
 
 	if (NOTICE_ID_FILTER.includes(news.id)) {
 		return [];
 	}
-	if (NOTICE_TITLE_FILTER.some((x) => (x.position === 'start' ? title.startsWith(x.value) : title.endsWith(x.value)))) {
+	if (isTitleFiltered(title)) {
 		return [];
 	}
 
